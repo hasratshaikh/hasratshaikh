@@ -1,8 +1,14 @@
 <div align="center">
 
-# HASRAT SHAIKH
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E53935,50:1E88E5,100:00C853&height=260&section=header&text=HASRAT%20SHAIKH&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20DEVELOPER%20%7C%20FOUNDER%20%40%20SHANOVA%20TECHNOLOGY&descSize=17&descAlignY=60" width="100%" />
 
-**SOFTWARE ENGINEER · AI DEVELOPER · FOUNDER, SHANOVA TECHNOLOGY**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=00E676&center=true&vCenter=true&width=860&lines=%3E+Building+intelligent+applications...;%3E+Full+Stack+%7C+Backend+%7C+Applied+AI;%3E+LLMs+%7C+RAG+%7C+Agentic+AI+%7C+Automation;%3E+Shipping+products+from+Mumbai%2C+India;%3E+Build+software+that+matters." />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=hasratshaikh&style=for-the-badge&color=1E88E5&label=PROFILE+VIEWS&labelColor=0D1117" />
+<img src="https://img.shields.io/github/followers/hasratshaikh?style=for-the-badge&color=00C853&labelColor=0D1117&logo=github&logoColor=white" />
+<img src="https://img.shields.io/github/stars/hasratshaikh?style=for-the-badge&color=E53935&labelColor=0D1117&logo=github&logoColor=white" />
 
 </div>
 
@@ -153,15 +159,15 @@ I work with web platforms, API integrations, databases, and LLM-based applicatio
 
 ## `04 // ENGINEERING FOCUS`
 
-```text
-[01] Full-Stack Application Development   ████████████████░░░░
-[02] REST API Development & Integration   ████████████████░░░░
-[03] Backend Engineering                  ███████████████░░░░░
-[04] Database Design & Management         ███████████████░░░░░
-[05] AI-Powered Application Development   █████████████████░░░
-[06] LLM Integration & RAG Systems        ███████████████░░░░░
-[07] Agentic AI & Workflow Automation     ██████████████░░░░░░
-[08] Software Design & Problem Solving    ████████████████░░░░
+```mermaid
+%%{init: {'theme':'base','themeVariables': {'pie1':'#E53935','pie2':'#1E88E5','pie3':'#00C853','pie4':'#FF8A80','pie5':'#82B1FF','pie6':'#69F0AE','pieTitleTextSize':'20px','pieOuterStrokeWidth':'2px','pieStrokeColor':'#0D1117','pieSectionTextColor':'#0D1117','pieLegendTextColor':'#8B949E','pieTitleTextColor':'#C9D1D9'}}}%%
+pie showData title Engineering Focus
+    "Full-Stack Development" : 25
+    "AI and LLM Applications" : 25
+    "Backend and APIs" : 20
+    "Databases" : 10
+    "RAG and Agentic AI" : 12
+    "Automation" : 8
 ```
 
 ---
@@ -191,7 +197,32 @@ I work with web platforms, API integrations, databases, and LLM-based applicatio
 
 ---
 
-## `07 // DEV PHILOSOPHY`
+## `07 // GITHUB ANALYTICS`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=hasratshaikh&show_icons=true&include_all_commits=true&hide_border=false&border_color=1E88E5&bg_color=0D1117&title_color=1E88E5&icon_color=E53935&text_color=C9D1D9&ring_color=00C853" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasratshaikh&layout=donut-vertical&hide_border=false&border_color=00C853&bg_color=0D1117&title_color=00C853&text_color=C9D1D9" width="49%" />
+
+<img src="https://streak-stats.demolab.com?user=hasratshaikh&theme=dark&background=0D1117&border=E53935&ring=00C853&fire=E53935&currStreakNum=1E88E5&currStreakLabel=1E88E5&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" width="75%" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=hasratshaikh&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" width="100%" />
+
+</div>
+
+---
+
+## `08 // CONTRIBUTION NETWORK`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasratshaikh&bg_color=0D1117&color=00C853&line=1E88E5&point=E53935&area=true&area_color=1E88E5&hide_border=true&custom_title=Hasrat%20Shaikh%20%7C%20Contribution%20Graph" width="100%" />
+
+</div>
+
+---
+
+## `09 // DEV PHILOSOPHY`
 
 ```javascript
 const hasrat = {
@@ -203,7 +234,7 @@ const hasrat = {
 
 ---
 
-## `08 // CONNECT`
+## `10 // CONNECT`
 
 ```diff
 + GitHub    : github.com/hasratshaikh
@@ -215,18 +246,8 @@ const hasrat = {
 
 [GitHub](https://github.com/hasratshaikh) · [LinkedIn](https://www.linkedin.com/in/hasrat-shaikh-2a4588275/) · [Website](https://www.shanovatechnology.com) · [Instagram](https://instagram.com/shanovatechnology) · [Email](mailto:shanovatechnology@gmail.com)
 
----
-
 <div align="center">
 
-```text
-┌──────────────────────────────────────────────┐
-│           END OF TRANSMISSION                │
-│                                              │
-│  BUILD SOFTWARE THAT MATTERS.                │
-│  ENGINEER SOLUTIONS THAT SCALE.              │
-│  TURN IDEAS INTO REALITY.                    │
-└──────────────────────────────────────────────┘
-```
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E53935,50:1E88E5,100:00C853&height=140&section=footer&animation=twinkling&text=BUILD%20SOFTWARE%20THAT%20MATTERS&fontSize=22&fontColor=FFFFFF&fontAlignY=65" width="100%" />
 
 </div>
