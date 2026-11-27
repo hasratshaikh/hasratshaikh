@@ -1,228 +1,228 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Hasrat Shaikh" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E53935,50:1E88E5,100:00C853&height=260&section=header&text=HASRAT%20SHAIKH&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=twinkling&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20DEVELOPER%20%7C%20FOUNDER%20%40%20SHANOVA%20TECHNOLOGY&descSize=17&descAlignY=60" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2600&pause=900&color=00E676&background=0D111700&center=true&vCenter=true&width=720&height=30&lines=%3E+building+intelligent+applications...;%3E+full+stack+%7C+backend+%7C+applied+ai;%3E+llms+%7C+rag+%7C+agentic+ai+%7C+automation;%3E+shipping+products+from+mumbai%2C+india" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=800&color=00E676&center=true&vCenter=true&width=860&lines=%3E+Building+intelligent+applications...;%3E+Full+Stack+%7C+Backend+%7C+Applied+AI;%3E+LLMs+%7C+RAG+%7C+Agentic+AI+%7C+Automation;%3E+Shipping+products+from+Mumbai%2C+India;%3E+Build+software+that+matters." />
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-BUILDING-00E676?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/MUMBAI-INDIA-8B949E?style=flat-square&labelColor=0D1117" />
-<img src="https://img.shields.io/badge/OPEN%20TO-FREELANCE%20%C2%B7%20COLLAB%20%C2%B7%20INTERNSHIPS-00E676?style=flat-square&labelColor=0D1117" />
-<img src="https://komarev.com/ghpvc/?username=hasratshaikh&style=flat-square&color=00E676&label=VIEWS&labelColor=0D1117" />
-
-<br/><br/>
-
-[**LinkedIn**](https://www.linkedin.com/in/hasrat-shaikh-2a4588275/) &nbsp;·&nbsp; [**Portfolio**](https://www.shanovatechnology.com) &nbsp;·&nbsp; [**Email**](mailto:shanovatechnology@gmail.com) &nbsp;·&nbsp; [**Live Projects**](#04--projects)
+<img src="https://komarev.com/ghpvc/?username=hasratshaikh&style=for-the-badge&color=1E88E5&label=PROFILE+VIEWS&labelColor=0D1117" />
+<img src="https://img.shields.io/github/followers/hasratshaikh?style=for-the-badge&color=00C853&labelColor=0D1117&logo=github&logoColor=white" />
+<img src="https://img.shields.io/github/stars/hasratshaikh?style=for-the-badge&color=E53935&labelColor=0D1117&logo=github&logoColor=white" />
 
 </div>
 
-<!-- TODO: add resume link, e.g. [**Resume**](https://link-to-your-resume.pdf) in the row above -->
-
-<br/>
-
-```text
-01001000 01000001 01010011 01010010 01000001 01010100   <- HASRAT
-01010011 01001000 01000001 01001001 01001011 01001000   <- SHAIKH
+```diff
++ STATUS      : BUILDING
+@@ LOCATION    : MUMBAI, INDIA @@
+- OPEN TO     : COLLABORATION · FREELANCE · INTERNSHIPS
 ```
 
 ---
 
-### `00 // recruiter snapshot`
-
-| | |
-|---|---|
-| **Role** | Software Engineer: Full Stack · Backend · Applied AI |
-| **Also** | Founder, Shanova Technology (builds software and AI products for businesses) |
-| **Core languages** | Python, Java, C++, JavaScript, TypeScript |
-| **Strongest areas** | Web apps, REST/API integration, databases, LLM-powered products (RAG, agentic AI) |
-| **Shipped** | 4 live products: GrowIQ AI, Shanova CRM, LetKrew, Moderation Magics |
-| **Experience** | Founder (current) · Software Development Intern, Prodigy InfoTech |
-| **Based in** | Mumbai, India |
-| **Looking for** | Software engineering, backend, and AI/ML-application roles · internships · freelance · collaborations |
-| **Reach me** | shanovatechnology@gmail.com |
-
----
-
-### `01 // about`
-
-I'm a Software Engineer who builds complete products, not just isolated features. I take an idea from problem definition through system design, implementation, and live deployment, and I keep improving it after launch.
-
-My work spans full-stack web platforms, backend services and API integrations, relational and document databases, and LLM-based applications. As founder of **Shanova Technology**, I handle the whole loop myself: understanding what a client actually needs, designing the solution, shipping it, and supporting it.
+## `00 // README.md`
 
 ```text
-understand the problem  ->  design a reliable solution  ->  write maintainable code  ->  ship  ->  improve
+hasrat@shanova ─────────────────────────────────────
+Role ............ Software Engineer
+Domain .......... Full Stack | Backend | Applied AI
+Venture ......... Founder, Shanova Technology
+Location ........ Mumbai, India
+Status .......... Building
+
+Languages.Core .. Python, Java, C++, JavaScript, TypeScript
+Frontend ........ HTML, CSS, React, Next.js, Angular
+Backend ......... Node.js, Express, Django, FastAPI
+Databases ....... MongoDB, MySQL, PostgreSQL, Supabase
+AI .............. LLM Apps, RAG, Agentic AI, APIs
+Tools ........... Git, GitHub, VS Code, Linux, Docker
+
+Projects ........ GrowIQ AI, Shanova CRM, LetKrew, Moderation Magics
+Experience ...... Prodigy InfoTech (Software Dev Intern)
+
+Mission ......... Build reliable software.
+                  Solve real-world problems.
+                  Create intelligent products.
+
+Contact ─────────────────────────────────────────────
+Website ......... www.shanovatechnology.com
+Email ........... shanovatechnology@gmail.com
+LinkedIn ........ hasrat-shaikh-2a4588275
+GitHub .......... hasratshaikh
+Instagram ....... @shanovatechnology
 ```
 
 ---
 
-### `02 // what i bring`
+## `01 // PROFESSIONAL SUMMARY`
 
-| Capability | What it looks like in practice |
-|---|---|
-| **End-to-end ownership** | Plans, builds, deploys, and maintains products without hand-holding, since I run a company where nobody else will do it |
-| **Full-stack delivery** | React / Next.js / Angular frontends with Node.js, Express, Django, or FastAPI backends |
-| **Data layer fluency** | Working with both SQL (MySQL, PostgreSQL) and NoSQL (MongoDB), plus managed backends (Supabase, Firebase) |
-| **Applied AI** | LLM apps, retrieval-augmented generation (RAG), agentic workflows, prompt engineering, third-party API integration |
-| **Product thinking** | Builds tools around real user problems (growth, CRM, collaboration), not tech for its own sake |
-| **Client communication** | Translates business needs into scoped, shippable software through client-facing work at Shanova Technology |
+Software Engineer focused on building full-stack web applications, backend systems, and AI-powered software products, from the first idea to a live deployment.
+
+I work with web platforms, API integrations, databases, and LLM-based applications, and I run **Shanova Technology**, where I build software, AI solutions, and digital products for businesses.
+
+```diff
++ understand the problem
+@@ design a reliable solution @@
+- write maintainable code, then keep improving it
+```
 
 ---
 
-### `03 // stack`
+## `02 // SYSTEM STATUS`
+
+```diff
++ BUILDING   : GrowIQ AI, Shanova CRM
+@@ EXPLORING  : RAG pipelines, agentic AI, workflow automation @@
+- IMPROVING  : system design, backend architecture, clean code
++ OPEN FOR   : freelance projects, collaborations, internships
+```
+
+---
+
+## `03 // TECH STACK`
+
+### Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,angular&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,supabase,firebase&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,netlify,vercel,postman&theme=dark" />
+<img src="https://img.shields.io/badge/Python-1E88E5?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117" alt="Python" />
+<img src="https://img.shields.io/badge/Java-1E88E5?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0D1117" alt="Java" />
+<img src="https://img.shields.io/badge/C++-1E88E5?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0D1117" alt="C++" />
+<img src="https://img.shields.io/badge/JavaScript-1E88E5?style=for-the-badge&logo=javascript&logoColor=white&labelColor=0D1117" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-1E88E5?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117" alt="TypeScript" />
 
 </div>
 
-```text
-Languages ...... Python, Java, C++, JavaScript, TypeScript
-Frontend ....... HTML, CSS, React, Next.js, Angular
-Backend ........ Node.js, Express, Django, FastAPI
-Databases ...... MongoDB, MySQL, PostgreSQL, Supabase, Firebase
-AI ............. LLM Apps, RAG, Agentic AI, Prompt Engineering, API Integration
-Tools .......... Git, GitHub, VS Code, Linux, Docker, Netlify, Vercel, Postman
-```
+### Frontend
 
 <div align="center">
 
-<img src="./assets/binary-graph.svg" width="100%" alt="Engineering focus as binary graph" />
+<img src="https://img.shields.io/badge/HTML-00C853?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-00C853?style=for-the-badge&logo=css3&logoColor=white&labelColor=0D1117" alt="CSS" />
+<img src="https://img.shields.io/badge/React-00C853?style=for-the-badge&logo=react&logoColor=white&labelColor=0D1117" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-00C853?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0D1117" alt="Next.js" />
+<img src="https://img.shields.io/badge/Angular-00C853?style=for-the-badge&logo=angular&logoColor=white&labelColor=0D1117" alt="Angular" />
 
 </div>
 
----
-
-### `04 // projects`
-
-Four products live today. Open any card for the problem, the build, and the link.
-
-<details open>
-<summary><b>GrowIQ AI</b> &nbsp;·&nbsp; AI personal growth platform &nbsp;·&nbsp; <a href="https://growiqai.netlify.app/">live</a></summary>
-
-<br/>
-
-- **Problem:** people building a personal brand or career get generic advice and no structured feedback on their actual profiles.
-- **Solution:** one platform that audits profiles and turns the results into a plan.
-- **Features:** Instagram audit · LinkedIn audit · resume analyzer · content strategy generator · goal planner
-- **Engineering focus:** LLM-powered analysis, structured prompts, API integration, a clean product UX
-- **My role:** designed and built end to end
-
-<!-- TODO: add exact stack (e.g. React + FastAPI + OpenAI/Gemini API), user numbers, or any measurable outcome -->
-
-</details>
-
-<details>
-<summary><b>Shanova CRM</b> &nbsp;·&nbsp; Customer relationship management &nbsp;·&nbsp; <a href="https://shanovacrm.netlify.app/">live</a></summary>
-
-<br/>
-
-- **Problem:** small businesses lose leads and follow-ups across spreadsheets and chats.
-- **Solution:** a single place to manage clients, track leads, and schedule follow-ups.
-- **Engineering focus:** data modelling, lead and client workflows, follow-up tracking
-- **My role:** designed and built end to end
-
-<!-- TODO: add stack, auth/roles if applicable, and any usage numbers -->
-
-</details>
-
-<details>
-<summary><b>LetKrew</b> &nbsp;·&nbsp; Brand and creator collaboration platform &nbsp;·&nbsp; <a href="https://letkrew.netlify.app/">live</a></summary>
-
-<br/>
-
-- **Problem:** brands and creators struggle to find each other and agree on collaborations.
-- **Solution:** a platform that connects the two sides.
-- **Engineering focus:** two-sided marketplace flows, profiles, discovery
-- **My role:** designed and built end to end
-
-<!-- TODO: add stack and any outcome metrics -->
-
-</details>
-
-<details>
-<summary><b>Moderation Magics</b> &nbsp;·&nbsp; Digital platform and website &nbsp;·&nbsp; <a href="https://www.moderationmagics.com/">live</a></summary>
-
-<br/>
-
-- **What it is:** a live digital platform and website on its own domain.
-- **Engineering focus:** responsive front end and production deployment
-
-<!-- TODO: add client context, stack, and results if you can share them -->
-
-</details>
-
----
-
-### `05 // engineering approach`
-
-```text
-01  Start from the user problem, then pick the tech. Never the other way round.
-02  Design the data model and API contract before writing UI.
-03  Keep modules small, named clearly, and easy to change.
-04  Ship a working slice early, then iterate on real feedback.
-05  Version everything with Git, deploy through CI-friendly hosts (Netlify, Vercel).
-06  Treat AI output as a component that needs validation, not as magic.
-```
-
----
-
-### `06 // experience`
-
-```text
-[ NOW ]  Founder & Software Engineer, Shanova Technology (Mumbai, India)
-         Software development · AI solutions · Social media management
-
-[ PAST ] Software Development Intern, Prodigy InfoTech
-         Python programming · problem solving · project work submitted via GitHub
-```
-
-**Shanova Technology**
-- Builds web platforms, internal tools, and AI-powered products for business clients.
-- Owns the whole delivery cycle: requirements, architecture, development, deployment, support.
-- Manages social media growth and digital presence for businesses, which gives me direct insight into what end users and marketers need from software.
-
-**Prodigy InfoTech: Software Development Intern**
-- Wrote Python programs and solved structured problem-solving tasks.
-- Submitted project work through GitHub, practising version control and clean handoff.
-
-<!-- TODO: add Education section here (degree, college, year) -->
-
----
-
-### `07 // currently exploring`
-
-```text
-> RAG pipelines ............ retrieval quality, chunking, evaluation
-> Agentic AI ............... tool-using agents and multi-step workflows
-> Workflow automation ...... connecting APIs into reliable pipelines
-> System design ............ scalable backend architecture
-> Clean code ............... testing, structure, maintainability
-```
-
----
-
-### `08 // telemetry`
+### Backend
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hasratshaikh&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=00E676&icon_color=00E676&text_color=C9D1D9&ring_color=00E676" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasratshaikh&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E676&text_color=C9D1D9" width="49%" />
+<img src="https://img.shields.io/badge/Node.js-E53935?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=0D1117" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-E53935?style=for-the-badge&logo=express&logoColor=white&labelColor=0D1117" alt="Express" />
+<img src="https://img.shields.io/badge/Django-E53935?style=for-the-badge&logo=django&logoColor=white&labelColor=0D1117" alt="Django" />
+<img src="https://img.shields.io/badge/FastAPI-E53935?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0D1117" alt="FastAPI" />
 
-<img src="https://streak-stats.demolab.com?user=hasratshaikh&theme=dark&background=0D1117&hide_border=true&ring=00E676&fire=00E676&currStreakNum=00E676&currStreakLabel=00E676&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" width="75%" />
+</div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasratshaikh&bg_color=0D1117&color=00E676&line=00E676&point=FFFFFF&area=true&area_color=00E676&hide_border=true&hide_title=true" width="100%" />
+### Databases & Services
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/MongoDB-1E88E5?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0D1117" alt="MongoDB" />
+<img src="https://img.shields.io/badge/MySQL-1E88E5?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0D1117" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-1E88E5?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0D1117" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Supabase-1E88E5?style=for-the-badge&logo=supabase&logoColor=white&labelColor=0D1117" alt="Supabase" />
+<img src="https://img.shields.io/badge/Firebase-1E88E5?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0D1117" alt="Firebase" />
+
+</div>
+
+### AI & Intelligent Systems
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LLM%20Apps-00C853?style=for-the-badge&logo=openai&logoColor=white&labelColor=0D1117" alt="LLM Apps" />
+<img src="https://img.shields.io/badge/RAG-00C853?style=for-the-badge&logo=databricks&logoColor=white&labelColor=0D1117" alt="RAG" />
+<img src="https://img.shields.io/badge/Agentic%20AI-00C853?style=for-the-badge&logo=probot&logoColor=white&labelColor=0D1117" alt="Agentic AI" />
+<img src="https://img.shields.io/badge/Prompt%20Engineering-00C853?style=for-the-badge&logo=openai&logoColor=white&labelColor=0D1117" alt="Prompt Engineering" />
+<img src="https://img.shields.io/badge/API%20Integration-00C853?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=0D1117" alt="API Integration" />
+
+</div>
+
+### Tools & Deployment
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Git-E53935?style=for-the-badge&logo=git&logoColor=white&labelColor=0D1117" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-E53935?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-E53935?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=0D1117" alt="VS Code" />
+<img src="https://img.shields.io/badge/Linux-E53935?style=for-the-badge&logo=linux&logoColor=white&labelColor=0D1117" alt="Linux" />
+<img src="https://img.shields.io/badge/Docker-E53935?style=for-the-badge&logo=docker&logoColor=white&labelColor=0D1117" alt="Docker" />
+<img src="https://img.shields.io/badge/Netlify-E53935?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0D1117" alt="Netlify" />
+<img src="https://img.shields.io/badge/Vercel-E53935?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Vercel" />
+<img src="https://img.shields.io/badge/Postman-E53935?style=for-the-badge&logo=postman&logoColor=white&labelColor=0D1117" alt="Postman" />
 
 </div>
 
 ---
 
-### `09 // philosophy`
+## `04 // ENGINEERING FOCUS`
+
+```mermaid
+%%{init: {'theme':'base','themeVariables': {'pie1':'#E53935','pie2':'#1E88E5','pie3':'#00C853','pie4':'#FF8A80','pie5':'#82B1FF','pie6':'#69F0AE','pieTitleTextSize':'20px','pieOuterStrokeWidth':'2px','pieStrokeColor':'#0D1117','pieSectionTextColor':'#0D1117','pieLegendTextColor':'#8B949E','pieTitleTextColor':'#C9D1D9'}}}%%
+pie showData title Engineering Focus
+    "Full-Stack Development" : 25
+    "AI and LLM Applications" : 25
+    "Backend and APIs" : 20
+    "Databases" : 10
+    "RAG and Agentic AI" : 12
+    "Automation" : 8
+```
+
+---
+
+## `05 // FEATURED PROJECTS`
+
+| Project | What it is | Link |
+|---|---|---|
+| **GrowIQ AI** | AI personal growth platform: Instagram and LinkedIn audits, resume analyzer, content strategy, goal planner | [growiqai.netlify.app](https://growiqai.netlify.app/) |
+| **Shanova CRM** | Customer relationship management platform for clients, leads, and follow-ups | [shanovacrm.netlify.app](https://shanovacrm.netlify.app/) |
+| **LetKrew** | Brand and creator collaboration platform | [letkrew.netlify.app](https://letkrew.netlify.app/) |
+| **Moderation Magics** | Digital platform and website | [moderationmagics.com](https://www.moderationmagics.com/) |
+
+---
+
+## `06 // EXPERIENCE`
+
+```diff
++ Founder, Shanova Technology (Mumbai, India)
+@@ Technology · Software Development · AI Solutions · Social Media Management @@
+- Software Development Intern, Prodigy InfoTech
+```
+
+- Building web platforms, tools, and AI-powered products for clients.
+- Managing social media growth and digital presence for businesses.
+- Internship: Python programming, problem solving, and project work submitted through GitHub.
+
+---
+
+## `07 // GITHUB ANALYTICS`
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=hasratshaikh&show_icons=true&include_all_commits=true&hide_border=false&border_color=1E88E5&bg_color=0D1117&title_color=1E88E5&icon_color=E53935&text_color=C9D1D9&ring_color=00C853" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hasratshaikh&layout=donut-vertical&hide_border=false&border_color=00C853&bg_color=0D1117&title_color=00C853&text_color=C9D1D9" width="49%" />
+
+<img src="https://streak-stats.demolab.com?user=hasratshaikh&theme=dark&background=0D1117&border=E53935&ring=00C853&fire=E53935&currStreakNum=1E88E5&currStreakLabel=1E88E5&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" width="75%" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=hasratshaikh&theme=darkhub&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" width="100%" />
+
+</div>
+
+---
+
+## `08 // CONTRIBUTION NETWORK`
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hasratshaikh&bg_color=0D1117&color=00C853&line=1E88E5&point=E53935&area=true&area_color=1E88E5&hide_border=true&custom_title=Hasrat%20Shaikh%20%7C%20Contribution%20Graph" width="100%" />
+
+</div>
+
+---
+
+## `09 // DEV PHILOSOPHY`
 
 ```javascript
 const hasrat = {
@@ -234,25 +234,20 @@ const hasrat = {
 
 ---
 
-### `10 // hire me / connect`
+## `10 // CONNECT`
 
-```text
-hasrat@shanova:~$ ./contact --for hiring
-> Roles ........ Software Engineer · Backend · AI application developer
-> Also ......... Internships · freelance projects · collaborations
-> Best way ..... email or LinkedIn
-
-GitHub ....... github.com/hasratshaikh
-LinkedIn ..... linkedin.com/in/hasrat-shaikh-2a4588275
-Website ...... www.shanovatechnology.com
-Instagram .... @shanovatechnology
-Email ........ shanovatechnology@gmail.com
+```diff
++ GitHub    : github.com/hasratshaikh
+@@ LinkedIn  : linkedin.com/in/hasrat-shaikh-2a4588275 @@
+- Website   : www.shanovatechnology.com
++ Instagram : @shanovatechnology
+@@ Email     : shanovatechnology@gmail.com @@
 ```
-
-<div align="center">
 
 [GitHub](https://github.com/hasratshaikh) · [LinkedIn](https://www.linkedin.com/in/hasrat-shaikh-2a4588275/) · [Website](https://www.shanovatechnology.com) · [Instagram](https://instagram.com/shanovatechnology) · [Email](mailto:shanovatechnology@gmail.com)
 
-<img src="./assets/footer.svg" width="100%" alt="Build software that matters" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E53935,50:1E88E5,100:00C853&height=140&section=footer&animation=twinkling&text=BUILD%20SOFTWARE%20THAT%20MATTERS&fontSize=22&fontColor=FFFFFF&fontAlignY=65" width="100%" />
 
 </div>
